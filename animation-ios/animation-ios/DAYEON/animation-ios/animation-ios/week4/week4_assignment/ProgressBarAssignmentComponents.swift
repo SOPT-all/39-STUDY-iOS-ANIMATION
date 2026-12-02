@@ -24,6 +24,26 @@ struct CircularProgressBarAssignment: View {
     }
 }
 
+struct Circular270ProgressBar: View {
+    let progress: Double
+    let tint: Color
+
+    var body: some View {
+        ZStack {
+            Circle()
+                .trim(from: 0, to: 270.0 / 360.0)
+                .stroke(Color(.systemGray5), style: StrokeStyle(lineWidth: 10, lineCap: .round))
+                .rotationEffect(.degrees(135))
+            
+            Circle()
+                .trim(from: 0, to: progress * 270.0 / 360.0)
+                .stroke(tint, style: StrokeStyle(lineWidth: 10, lineCap: .round))
+                .rotationEffect(.degrees(135))
+        }
+        .frame(width: 100, height: 100)
+    }
+}
+
 struct HorizontalLineAssignment: Shape {
     func path(in rect: CGRect) -> Path {
         Path { path in
