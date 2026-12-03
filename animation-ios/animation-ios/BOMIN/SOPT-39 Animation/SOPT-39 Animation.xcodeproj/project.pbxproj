@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		291A49AB3087B9B200E78A3B /* SOPT-39 Animation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SOPT-39 Animation.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		291A49AB3087B9B200E78A3B /* SOPT-39 Animation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "SOPT-39 Animation.app"; path = "/Users/kimbomin/Developer/39-STUDY-iOS-ANIMATION/animation-ios/animation-ios/BOMIN/SOPT-39 Animation/build/Debug-iphoneos/SOPT-39 Animation.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -31,16 +31,7 @@
 			isa = PBXGroup;
 			children = (
 				291A49AD3087B9B200E78A3B /* SOPT-39 Animation */,
-				291A49AC3087B9B200E78A3B /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		291A49AC3087B9B200E78A3B /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				291A49AB3087B9B200E78A3B /* SOPT-39 Animation.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -89,7 +80,7 @@
 			mainGroup = 291A49A23087B9B200E78A3B;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 291A49AC3087B9B200E78A3B /* Products */;
+			productRefGroup = 291A49A23087B9B200E78A3B;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
