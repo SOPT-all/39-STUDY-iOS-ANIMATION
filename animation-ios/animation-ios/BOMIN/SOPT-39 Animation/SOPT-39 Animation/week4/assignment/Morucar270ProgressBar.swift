@@ -35,4 +35,3 @@ struct Morucar270ProgressBar: View {
         .frame(width: 200, height: 200)
     }
 }
-

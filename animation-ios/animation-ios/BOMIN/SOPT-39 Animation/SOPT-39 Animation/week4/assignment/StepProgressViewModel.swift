@@ -17,7 +17,7 @@ final class StepProgressViewModel {
     }
 
     var percent: Int {
-        Int((progress * 100).rounded())
+        currentStep * 100 / totalSteps
     }
 
     var percentText: String {

@@ -47,7 +47,3 @@ struct StepProgressView: View {
         viewModel.isCompleted ? .green : .pink
     }
 }
-
-#Preview {
-    StepProgressView()
-}
