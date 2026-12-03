@@ -18,12 +18,14 @@ struct PostSkeletonListView: View {
                 postList
             }
         }
-        .toolbar {
+        .overlay(alignment: .bottomTrailing) {
             Button("실패 테스트") {
                 Task {
                     await viewModel.load(shouldFail: true)
                 }
             }
+            .buttonStyle(.bordered)
+            .padding()
         }
         .task {
             await viewModel.load()
